@@ -94,7 +94,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Spacex Api Agentic Access](https://apis.io/agentic-access/spacex-api/spacex-api-agentic-access/)
+- [SpaceX API Agentic Access](https://apis.io/agentic-access/spacex-api/spacex-api-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -106,7 +106,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Spacex Api Launch Structure](https://apis.io/json-structure/spacex-api/spacex-api-launch-structure/)
+- [SpaceX API Launch Structure](https://apis.io/json-structure/spacex-api/spacex-api-launch-structure/)
 
 #### JSON-LD (1)
 
@@ -124,7 +124,7 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Spacex Api List Launches Example](https://apis.io/examples/spacex-api/spacex-api-list-launches-example/)
+- [SpaceX API List Launches Example](https://apis.io/examples/spacex-api/spacex-api-list-launches-example/)
 
 #### Collections (12)
 
@@ -154,71 +154,77 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Spacex Api Domain Security](https://apis.io/security/spacex-api/spacex-api-domain-security/)
-- [Spacex Api Vulnerability Disclosure](https://apis.io/security/spacex-api/spacex-api-vulnerability-disclosure/)
+- [SpaceX API Domain Security](https://apis.io/security/spacex-api/spacex-api-domain-security/)
+- [SpaceX API Vulnerability Disclosure](https://apis.io/security/spacex-api/spacex-api-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Spacex Api Plans Pricing](https://apis.io/plans/spacex-api/spacex-api-plans-pricing/)
+- [SpaceX API Plans Pricing](https://apis.io/plans/spacex-api/spacex-api-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Spacex Api Rate Limits](https://apis.io/rate-limits/spacex-api/spacex-api-rate-limits/)
+- [SpaceX API Rate Limits](https://apis.io/rate-limits/spacex-api/spacex-api-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Spacex Api Finops](https://apis.io/finops/spacex-api/spacex-api-finops/)
+- [SpaceX API Finops](https://apis.io/finops/spacex-api/spacex-api-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.spacex.com)
-- [Documentation](https://github.com/r-spacex/SpaceX-API/blob/master/docs/v5/README.md)
 - [Blog](https://www.spacex.com/blog/)
 
 ## API Evangelist rating
 
-**Kin Score 28.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 55.0 |
+| Contract quality | 60.0 |
 | Contract governance | 23.5 |
-| Operational transparency | 28.9 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 7.9 |
+| Access clarity | 12.8 |
 
-**Agent readiness 15.4** — agent-aware
+**Agent readiness 21.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | — |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
