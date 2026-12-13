@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The SpaceX API is an open-source REST API providing comprehensive data about SpaceX missions, rockets, capsules, cores, crew, launchpads, landing pads, payloads, and the Starlink satellite constellation. It offers endpoints for all past and upcoming launches, real-time mission data, and vehicle telemetry. No authentication is required.
+The SpaceX API is an open-source REST API that delivers extensive, publicly available data on SpaceX’s spaceflight activities. It covers a wide range of resources including missions, rockets, Dragon capsules, first‑stage cores, crew members, launch and landing pads, payloads, and the growing Starlink satellite constellation. The API provides endpoints for historical launches as well as upcoming missions, offering real‑time telemetry and detailed vehicle specifications. All data is freely accessible without authentication, enabling developers, researchers, and enthusiasts to build applications, visualizations, and analyses of SpaceX’s operations and achievements.
 
-**Areas:** Space · Aerospace · Launches · SpaceX
+**Areas:** Space · Aerospace · Launches · SpaceX · Rockets · Satellites
 
 ## SpaceX API on APIs.io
 
